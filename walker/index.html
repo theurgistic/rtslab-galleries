@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>walker — rtslab model</title><style>
+  :root { color-scheme: dark; --bg:#14161a; --card:#1c1f26; --line:#2a2e37;
+          --fg:#e7e9ee; --dim:#8b93a3; --amber:#f2c14e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:15px/1.5 -apple-system, system-ui, Segoe UI, Roboto, sans-serif; }
+  .wrap { max-width:1180px; margin:0 auto; padding:24px 18px 64px; }
+  a { color:#9ecbff; }
+  .top { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  h1 { font-size:28px; margin:0; letter-spacing:.3px; }
+  h1 .sub { color:var(--dim); font-weight:400; font-size:15px; }
+  .back { color:var(--dim); text-decoration:none; font-size:14px; }
+  .back:hover { color:var(--fg); }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:1.5px; color:var(--dim);
+       margin:40px 0 14px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+  .concept { color:#b9c0ce; margin:6px 0 0; max-width:68ch; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); }
+  .anim-grid { grid-template-columns:repeat(auto-fill, minmax(300px,1fr)); }
+  .card { margin:0; background:var(--card); border:1px solid var(--line);
+          border-radius:12px; overflow:hidden; }
+  .card img { display:block; width:100%; height:auto; background:#0f1013; }
+  figcaption { padding:10px 12px 12px; font-weight:600; }
+  figcaption .side { color:var(--dim); font-weight:400; }
+  figcaption .note { font-weight:400; color:#9aa2b1; font-size:13px; margin:6px 0 0; }
+  .notes { margin:0; padding-left:20px; color:#cdd3de; max-width:74ch; }
+  .notes li { margin:6px 0; }
+  .palette code { background:#262a33; padding:2px 6px; border-radius:5px; color:#cbd2df; }
+  .units { display:grid; gap:18px; grid-template-columns:repeat(auto-fill, minmax(240px,1fr)); }
+  .unit { display:block; text-decoration:none; color:inherit; background:var(--card);
+          border:1px solid var(--line); border-radius:14px; overflow:hidden; transition:border-color .15s; }
+  .unit:hover { border-color:#455; }
+  .unit img { display:block; width:100%; height:auto; background:#0f1013; }
+  .unit .meta { padding:12px 14px 14px; }
+  .unit .name { font-size:18px; font-weight:700; text-transform:capitalize; }
+  .unit .desc { color:var(--dim); font-size:13px; margin-top:3px; }
+  footer { margin-top:48px; color:#6b7280; font-size:12px; }
+</style></head><body><div class="wrap">
+  <div class="top"><h1>walker <span class="sub">— model review</span></h1>
+    <a class="back" href="../">← all units</a></div>
+  <p class="concept">AT-ST-style cannon walker on backward-knee legs — glass cannon</p>
+  <section><h2>Turntable (both sides)</h2><div class="grid"><figure class="card"><img loading="lazy" alt="Front" src="01_front.webp"><figcaption>Front</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Front ¾ R" src="02_front_right.webp"><figcaption>Front ¾ R</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Right" src="03_right.webp"><figcaption>Right</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Rear ¾ R" src="04_rear_right.webp"><figcaption>Rear ¾ R</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Rear" src="05_rear.webp"><figcaption>Rear</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Rear ¾ L" src="06_rear_left.webp"><figcaption>Rear ¾ L</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Left" src="07_left.webp"><figcaption>Left</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Front ¾ L" src="08_front_left.webp"><figcaption>Front ¾ L</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Hero R" src="09_hero_right.webp"><figcaption>Hero R</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Hero L" src="10_hero_left.webp"><figcaption>Hero L</figcaption></figure></div></section>
+  <section><h2>Animations (each side)</h2><div class="grid anim-grid"><figure class="card"><img loading="lazy" alt="Idle <span class='side'>&mdash; right ¾</span>" src="idle_r.webp"><figcaption>Idle <span class='side'>&mdash; right ¾</span></figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Idle <span class='side'>&mdash; left ¾</span>" src="idle_l.webp"><figcaption>Idle <span class='side'>&mdash; left ¾</span></figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Walk <span class='side'>&mdash; right ¾</span>" src="walk_r.webp"><figcaption>Walk <span class='side'>&mdash; right ¾</span></figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Walk <span class='side'>&mdash; left ¾</span>" src="walk_l.webp"><figcaption>Walk <span class='side'>&mdash; left ¾</span></figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Attack <span class='side'>&mdash; right ¾</span>" src="attack_r.webp"><figcaption>Attack <span class='side'>&mdash; right ¾</span></figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Attack <span class='side'>&mdash; left ¾</span>" src="attack_l.webp"><figcaption>Attack <span class='side'>&mdash; left ¾</span></figcaption></figure></div></section>
+  
+  <section><h2>Team-colour check (enemy / red)</h2><div class="grid"><figure class="card"><img loading="lazy" alt="Red — front" src="red/01_front.webp"><figcaption>Red — front</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Red — hero R" src="red/09_hero_right.webp"><figcaption>Red — hero R</figcaption></figure>
+<figure class="card"><img loading="lazy" alt="Red — hero L" src="red/10_hero_left.webp"><figcaption>Red — hero L</figcaption></figure></div></section>
+  <section><h2>Palette roles</h2><p class="palette"><code>primary</code>: "team" &nbsp;·&nbsp; <code>dark</code>: {"darken": 0.5} &nbsp;·&nbsp; <code>accent</code>: [0.95, 0.78, 0.2]</p></section>
+  <footer>rtslab model review · rendered by the rtslab model pipeline</footer>
+</div></body></html>

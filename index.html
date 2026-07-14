@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>rtslab — unit gallery</title><style>
+  :root { color-scheme: dark; --bg:#14161a; --card:#1c1f26; --line:#2a2e37;
+          --fg:#e7e9ee; --dim:#8b93a3; --amber:#f2c14e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:15px/1.5 -apple-system, system-ui, Segoe UI, Roboto, sans-serif; }
+  .wrap { max-width:1180px; margin:0 auto; padding:24px 18px 64px; }
+  a { color:#9ecbff; }
+  .top { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  h1 { font-size:28px; margin:0; letter-spacing:.3px; }
+  h1 .sub { color:var(--dim); font-weight:400; font-size:15px; }
+  .back { color:var(--dim); text-decoration:none; font-size:14px; }
+  .back:hover { color:var(--fg); }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:1.5px; color:var(--dim);
+       margin:40px 0 14px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+  .concept { color:#b9c0ce; margin:6px 0 0; max-width:68ch; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); }
+  .anim-grid { grid-template-columns:repeat(auto-fill, minmax(300px,1fr)); }
+  .card { margin:0; background:var(--card); border:1px solid var(--line);
+          border-radius:12px; overflow:hidden; }
+  .card img { display:block; width:100%; height:auto; background:#0f1013; }
+  figcaption { padding:10px 12px 12px; font-weight:600; }
+  figcaption .side { color:var(--dim); font-weight:400; }
+  figcaption .note { font-weight:400; color:#9aa2b1; font-size:13px; margin:6px 0 0; }
+  .notes { margin:0; padding-left:20px; color:#cdd3de; max-width:74ch; }
+  .notes li { margin:6px 0; }
+  .palette code { background:#262a33; padding:2px 6px; border-radius:5px; color:#cbd2df; }
+  .units { display:grid; gap:18px; grid-template-columns:repeat(auto-fill, minmax(240px,1fr)); }
+  .unit { display:block; text-decoration:none; color:inherit; background:var(--card);
+          border:1px solid var(--line); border-radius:14px; overflow:hidden; transition:border-color .15s; }
+  .unit:hover { border-color:#455; }
+  .unit img { display:block; width:100%; height:auto; background:#0f1013; }
+  .unit .meta { padding:12px 14px 14px; }
+  .unit .name { font-size:18px; font-weight:700; text-transform:capitalize; }
+  .unit .desc { color:var(--dim); font-size:13px; margin-top:3px; }
+  footer { margin-top:48px; color:#6b7280; font-size:12px; }
+</style></head><body><div class="wrap">
+  <div class="top"><h1>rtslab <span class="sub">— unit model gallery</span></h1></div>
+  <p class="concept">Chunky cartoon-robot RTS units — turntables (both sides) and animation
+  previews. Rendered from the <code>rtslab</code> model pipeline.</p>
+  <section><h2>Units</h2><div class="units"><a class="unit" href="basilisk/"><img loading="lazy" alt="basilisk" src="basilisk/09_hero_right.webp"><div class="meta"><div class="name">basilisk</div><div class="desc">Twin telescoping-gun siege tank — guns + legs extend when it digs in</div></div></a>
+<a class="unit" href="battery/"><img loading="lazy" alt="battery" src="battery/09_hero_right.webp"><div class="meta"><div class="name">battery</div><div class="desc">Six-legged missile-turret walker — hexagon hull, recoilless missile pods</div></div></a>
+<a class="unit" href="reaper/"><img loading="lazy" alt="reaper" src="reaper/09_hero_right.webp"><div class="meta"><div class="name">reaper</div><div class="desc">Four-legged saw-crawler — melee</div></div></a>
+<a class="unit" href="salamander/"><img loading="lazy" alt="salamander" src="salamander/09_hero_right.webp"><div class="meta"><div class="name">salamander</div><div class="desc">Quad-stomper flamethrower brawler — sweeping flame nozzle</div></div></a>
+<a class="unit" href="spider/"><img loading="lazy" alt="spider" src="spider/09_hero_right.webp"><div class="meta"><div class="name">spider</div><div class="desc">Three-legged radial walker with a twin side-gun turret</div></div></a>
+<a class="unit" href="tank/"><img loading="lazy" alt="tank" src="tank/09_hero_right.webp"><div class="meta"><div class="name">tank</div><div class="desc">Tracked turret bot — the basic ranged unit</div></div></a>
+<a class="unit" href="walker/"><img loading="lazy" alt="walker" src="walker/09_hero_right.webp"><div class="meta"><div class="name">walker</div><div class="desc">AT-ST-style cannon walker on backward-knee legs — glass cannon</div></div></a></div></section>
+  <footer>rtslab · 7 units</footer>
+</div></body></html>

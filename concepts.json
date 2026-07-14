@@ -1,0 +1,9 @@
+{
+  "basilisk": "Twin telescoping-gun siege tank \u2014 guns + legs extend when it digs in",
+  "battery": "Six-legged missile-turret walker \u2014 hexagon hull, recoilless missile pods",
+  "reaper": "Four-legged saw-crawler \u2014 melee",
+  "salamander": "Quad-stomper flamethrower brawler \u2014 sweeping flame nozzle",
+  "spider": "Three-legged radial walker with a twin side-gun turret",
+  "tank": "Tracked turret bot \u2014 the basic ranged unit",
+  "walker": "AT-ST-style cannon walker on backward-knee legs \u2014 glass cannon"
+}
