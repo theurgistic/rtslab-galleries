@@ -1,0 +1,37 @@
+# Dev journal
+
+A running log of notable **visual / UX changes** to [rtslab](https://github.com/theurgistic/rtslab),
+kept here in the galleries repo alongside the unit turntables. One
+self-contained HTML page per change, so we can pull up how the game looked
+and felt at each step. It's easy to forget how fast this moves; this is the
+receipt.
+
+## How it works
+
+- Each entry is a single, self-contained HTML file named
+  `YYYY-MM-DD-<slug>.html`. Screenshots are embedded as `data:` URIs so the
+  page works offline and needs no assets alongside it.
+- Every screenshot is a **real render from the running game** (usually
+  captured by a `--*shot` dev harness), never a mockup.
+- [`index.html`](index.html) lists the entries, newest first. Add a card
+  there when you add an entry.
+- Served as part of the GitHub Pages site (linked from the gallery root).
+
+## Adding an entry
+
+The trigger is **right before merging a feature to `main`** in the `rtslab`
+repo — its `CLAUDE.md` (Conventions) tells the agent to *suggest* an entry
+then, not do it automatically. When Nick says yes:
+
+1. Capture fresh screenshots of the feature from the running game.
+2. Write `dev-journal/YYYY-MM-DD-<slug>.html` here (embed the images).
+3. Add a card for it to `index.html`.
+4. Commit + push this repo.
+
+## Entries
+
+- **2026-07-14 — Selection panel redesign**
+  ([`2026-07-14-info-panel-redesign.html`](2026-07-14-info-panel-redesign.html))
+  — replaced the text-button info panel with SC2-style command + stats
+  panels (portrait train grid, hotkey badges, tin/juice/supply cost chips,
+  per-type count tiles, live-rendered unit portraits).

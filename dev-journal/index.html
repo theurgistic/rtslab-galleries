@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>rtslab — dev journal</title>
+<style>
+  :root {
+    --bg: #0a0d11; --panel: #12171d; --panel-2: #1a222b; --border: #29333d;
+    --ink: #ccd6e0; --ink-dim: #7e8c99; --tin: #59dbeb; --juice: #ffb827;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 30px rgba(0,0,0,.35);
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f3f5f7; --panel: #ffffff; --panel-2: #eef1f4; --border: #d6dce2;
+      --ink: #1a2530; --ink-dim: #5c6b78; --tin: #0b9fb4; --juice: #c07d00;
+      --shadow: 0 1px 3px rgba(20,30,40,.08), 0 10px 26px rgba(20,30,40,.06);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f3f5f7; --panel: #ffffff; --panel-2: #eef1f4; --border: #d6dce2;
+    --ink: #1a2530; --ink-dim: #5c6b78; --tin: #0b9fb4; --juice: #c07d00;
+    --shadow: 0 1px 3px rgba(20,30,40,.08), 0 10px 26px rgba(20,30,40,.06);
+  }
+  :root[data-theme="dark"] {
+    --bg: #0a0d11; --panel: #12171d; --panel-2: #1a222b; --border: #29333d;
+    --ink: #ccd6e0; --ink-dim: #7e8c99; --tin: #59dbeb; --juice: #ffb827;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 30px rgba(0,0,0,.35);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+    line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 56px 22px 96px; }
+  .back { font-family: var(--mono); font-size: 13px; color: var(--tin);
+    text-decoration: none; display: inline-block; margin-bottom: 26px; }
+  .back:hover { text-decoration: underline; }
+  .eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--tin); margin: 0 0 14px; display: flex;
+    align-items: center; gap: 10px; }
+  .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--tin); }
+  h1 { font-size: clamp(30px, 5vw, 44px); margin: 0 0 14px; letter-spacing: -.02em; font-weight: 680; }
+  .lede { font-size: 17px; color: var(--ink-dim); max-width: 60ch; margin: 0 0 44px; }
+  .feed { display: grid; gap: 16px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--panel);
+    border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px;
+    box-shadow: var(--shadow); transition: transform .12s ease, border-color .12s ease; }
+  a.card:hover { transform: translateY(-2px); border-color: var(--tin); }
+  a.card:focus-visible { outline: 2px solid var(--tin); outline-offset: 3px; }
+  .date { font-family: var(--mono); font-size: 12.5px; color: var(--tin);
+    letter-spacing: .08em; margin: 0 0 8px; }
+  .card h2 { font-size: 21px; margin: 0 0 8px; letter-spacing: -.01em; font-weight: 640; }
+  .card p { margin: 0; color: var(--ink-dim); font-size: 15px; }
+  .tags { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: var(--mono); font-size: 11px; color: var(--ink-dim);
+    border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; }
+  footer { margin-top: 48px; color: var(--ink-dim); font-size: 13.5px; font-family: var(--mono); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Unit gallery</a>
+    <p class="eyebrow">rtslab</p>
+    <h1>Dev journal</h1>
+    <p class="lede">
+      A running log of notable visual &amp; UX changes — one page per change, every
+      screenshot a real render from the running game. It's easy to forget how fast this
+      moves; this is the receipt.
+    </p>
+    <div class="feed">
+      <a class="card" href="2026-07-14-info-panel-redesign.html">
+        <p class="date">2026 · 07 · 14</p>
+        <h2>Selection panel, rebuilt around portraits</h2>
+        <p>
+          Replaced the text-button info panel with SC2-style command + stats panels: a
+          portrait train grid with hotkey badges and tin / juice / supply cost chips, one
+          portrait-with-count tile per unit type for a mixed army, and live-rendered unit
+          portraits (including the base dome).
+        </p>
+        <div class="tags">
+          <span class="tag">ui</span><span class="tag">selection</span>
+          <span class="tag">portraits</span><span class="tag">before / after</span>
+        </div>
+      </a>
+    </div>
+    <footer>newest first · add a card when you add an entry</footer>
+  </div>
+</body>
+</html>
