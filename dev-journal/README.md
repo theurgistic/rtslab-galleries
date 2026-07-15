@@ -35,3 +35,8 @@ then, not do it automatically. When Nick says yes:
   — replaced the text-button info panel with SC2-style command + stats
   panels (portrait train grid, hotkey badges, tin/juice/supply cost chips,
   per-type count tiles, live-rendered unit portraits).
+- **2026-07-11 – 14 — Inaugural / the story so far**
+  ([`2026-07-11-the-story-so-far.html`](2026-07-11-the-story-so-far.html))
+  — retrospective catch-up covering everything before the first entry: the
+  modes, a day-by-day timeline of the first four days, the determinism +
+  art-pipeline architecture, and the unit roster.
