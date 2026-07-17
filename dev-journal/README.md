@@ -30,6 +30,14 @@ then, not do it automatically. When Nick says yes:
 
 ## Entries
 
+- **2026-07-17 — Audio integration v1: the game learns to make noise**
+  ([`2026-07-17-audio-integration.html`](2026-07-17-audio-integration.html))
+  — the event-driven audio system: AudioManager event registry with
+  choke/overlap policies, positional battle sounds, espeak-ng-synthesized
+  unit voices (five talking units), under-attack warning, Basilisk siege
+  sound kit, and a Steam-clean licensing story. Embedded audio players
+  instead of screenshots.
+
 - **2026-07-17 — The Basilisk: siege modes land**
   ([`2026-07-17-basilisk-siege-tank.html`](2026-07-17-basilisk-siege-tank.html))
   — first brand-new unit on three new generalized systems: unit modes
