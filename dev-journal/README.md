@@ -30,6 +30,12 @@ then, not do it automatically. When Nick says yes:
 
 ## Entries
 
+- **2026-07-17 — The Basilisk: siege modes land**
+  ([`2026-07-17-basilisk-siege-tank.html`](2026-07-17-basilisk-siege-tank.html))
+  — first brand-new unit on three new generalized systems: unit modes
+  (Q/W siege toggle, deploy clip both ways), damage kinds, and splash
+  (locked-impact ground shells, friendly fire, radius-true blast ring).
+
 - **2026-07-14 — Selection panel redesign**
   ([`2026-07-14-info-panel-redesign.html`](2026-07-14-info-panel-redesign.html))
   — replaced the text-button info panel with SC2-style command + stats
