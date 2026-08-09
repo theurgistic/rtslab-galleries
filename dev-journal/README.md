@@ -30,6 +30,14 @@ then, not do it automatically. When Nick says yes:
 
 ## Entries
 
+- **2026-08-08 — The bot plays itself: `--aivsai` spectator mode**
+  ([`2026-08-08-ai-vs-ai-spectator.html`](2026-08-08-ai-vs-ai-spectator.html))
+  — a brain on both seats and no player at all: the bot banks toward its tier
+  unlock, masses a wave, and A-moves it into the enemy base. Plus the director
+  camera that had to exist once nobody was driving — contested-neighbourhood
+  scoring with a dwell timer and switch margin. Shots pulled from a
+  `--write-movie` capture.
+
 - **2026-07-17 — Deck-building v1: pick your deck, then tech into it**
   ([`2026-07-17-deck-building-v1.html`](2026-07-17-deck-building-v1.html))
   — the deck system lands: pre-queue picker (2 units × 3 tiers, unlimited
